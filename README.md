@@ -5,6 +5,7 @@
 - Free regions: Singapore, Frankfurt, Virginia. [Pro](https://anyproxy.site/pricing/) adds Tokyo and Los Angeles.
 - Completes Cloudflare's "Just a moment…" check on your behalf. Monthly test data: [free web proxy test](https://anyproxy.site/free-web-proxy-test/).
 - Runs modern web apps in the tab: video, social feeds, chat apps and browser games.
+- Public status page at [status.anyproxy.site](https://status.anyproxy.site): live status and 30-day uptime for every region, an "Is your site working?" check for popular sites, a changelog of fixes, and a form to report a site that doesn't open.
 
 ### Repositories
 
